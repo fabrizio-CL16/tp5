@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SISTEMA DE EVALUACION</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="seccion-usuario">
+    <h2>Ingresa tu nombre</h2>
+    <input type="text" id="nombreEstudiante" placeholder="nombre del estudiante">
+    <button onclick="continuar()">Continuar</button>
+  </div>
+
+  <div class="seccion-notas" style="display:none;">
+    <h2>CARGA LAS NOTAS</h2>
+    <div id="inputsNotas">
+      <input type="number" min="1" max="10" placeholder="Nota1">
+      <input type="number" min="1" max="10" placeholder="Nota2">
+      <input type="number" min="1" max="10" placeholder="Nota3">
+      <input type="number" min="1" max="10" placeholder="Nota4">
+      <input type="number" min="1" max="10" placeholder="Nota5">
+    </div>
+    <button onclick="evaluar()">Evaluar</button>
+  </div>
+
+  <div class="seccion-resumen" style="display:none;">
+    <h2>Resumen Final</h2>
+    <div id="resumen"></div>
+    <button onclick="reiniciar()">Reintentar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a8a3c;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .seccion-usuario,
+  .seccion-notas,
+  .seccion-resumen {
+    background-color: rgb(12, 224, 65);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: all 0.5s ease;
+  }
+  
+  input[type="text"],
+  input[type="number"] {
+    width: 100%;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+    border: 1px solid rgb(255, 255, 255);
+    box-sizing: border-box;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #49e778;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  .aprobado {
+    color: green;
+    font-weight: bold;
+  }
+  
+  .desaprobado {
+    color: red;
+    font-weight: bold;
+  }
+  
+  .info {
+    color: rgb(0, 0, 0);
+  }
+  
+  #resumen {
+    text-align: left;
+  }
+  
